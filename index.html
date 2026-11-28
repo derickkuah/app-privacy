@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – GatePass</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0d9488;
+      --accent-soft: #f0fdfa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a121e;
+        --surface: #111c2d;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #2dd4bf;
+        --accent-soft: #0f2928;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.05rem;
+    }
+    p { margin: 0 0 12px; }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy for GatePass</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> [Effective Date] &nbsp;|&nbsp;
+        <strong>Developer:</strong> [Your Name / Organization] &nbsp;|&nbsp;
+        <strong>Contact:</strong> <a href="mailto:[Your Contact Email]">[Your Contact Email]</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        <strong>GatePass</strong> ("the App") is an offline-first event door entry QR scanner, QR value reader,
+        QR code creator, and laptop barcode scanner utility. Your privacy is important to us. GatePass does not
+        require account registration or sign-in, does not display advertisements, and does not collect, sell,
+        or transmit your personal data to the developer.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Information Processed by the App</h2>
+
+      <h3>a. Camera and Photo Selection</h3>
+      <ul>
+        <li><strong>Live Camera Scanning:</strong> GatePass uses your device camera solely to scan QR codes and 1D/2D barcodes in real time. Barcode detection runs locally on your device. Camera images and video frames are processed in memory only and are never recorded, saved, or transmitted to the developer.</li>
+        <li><strong>Scan from Image:</strong> When you choose to scan a QR code from an image, the App uses the Android system Photo Picker so you can select a single image without granting broad storage access. The selected image is decoded locally on your device and is not uploaded to the developer.</li>
+      </ul>
+
+      <h3>b. Locally Stored Data</h3>
+      <p>
+        To support offline operation and quick history lookup, GatePass stores the following data
+        <strong>locally on your device</strong> using on-device storage (SQLite/Room and DataStore):
+      </p>
+      <ul>
+        <li>Scanned ticket codes, timestamps, sync status, and verification responses returned by your configured API (such as attendee type, name, company, or designation).</li>
+        <li>QR codes you create in the App (such as URLs, plain text, or vCard business card contact details).</li>
+        <li>App preferences and configuration (theme choice, sound/haptic alert settings, Scanner API URL, terminal name, and custom HTTP headers/body/response mappings).</li>
+      </ul>
+      <p>The developer has no access to this locally stored data.</p>
+
+      <h3>c. Data Sent to User-Configured Endpoints (Door Entry API)</h3>
+      <p>
+        When you configure a <strong>Scanner API URL</strong> in Settings and scan tickets in <strong>Door Entry</strong>
+        mode, the App sends HTTP requests directly from your device to <strong>the server URL you specify</strong>
+        (including the scanned QR payload, terminal name, and any custom headers or parameters you configure).
+      </p>
+      <ul>
+        <li>These requests are transmitted directly between your device and your chosen server.</li>
+        <li>The developer does not operate, host, intercept, or access your configured API server. Any data sent to your server is governed by the privacy policy of the organization operating that endpoint.</li>
+        <li>If you do not configure an API URL, or when using <strong>QR Reader</strong> or <strong>QR Creator</strong>, no verification requests are sent to any external server.</li>
+      </ul>
+
+      <h3>d. Laptop Scanner Mode (Bluetooth &amp; Local USB / Wi-Fi Bridge)</h3>
+      <ul>
+        <li><strong>Bluetooth HID Mode (Optional):</strong> If you enable Bluetooth laptop scanning, the App uses Bluetooth permissions solely to connect to a paired computer and send scanned QR/barcode text as keyboard input.</li>
+        <li><strong>USB / Wi-Fi Bridge (Optional):</strong> If you start the USB / Wi-Fi bridge, the App runs a temporary local server on your device to forward scanned codes directly to your computer over USB tethering or your local network. No data is routed through developer servers.</li>
+      </ul>
+
+      <h3>e. Opening External Links</h3>
+      <p>
+        In <strong>QR Reader</strong> mode, if a scanned QR code contains a web URL (<code>http://</code> or
+        <code>https://</code>) and you tap <strong>Open in Browser</strong>, the App launches your device's web
+        browser to visit that URL. We are not responsible for the content or privacy practices of external websites.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Permissions Used</h2>
+      <ul>
+        <li><strong>Camera:</strong> Required to scan QR codes and barcodes.</li>
+        <li><strong>Network / Internet Access:</strong> Used to check connectivity, send ticket verification requests to your user-configured API endpoint, and operate the optional local USB / Wi-Fi laptop bridge.</li>
+        <li><strong>Bluetooth (Optional):</strong> Used only if you connect to a laptop via Bluetooth keyboard mode.</li>
+        <li><strong>Vibration:</strong> Used for optional haptic feedback when scanning codes.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Third-Party Services &amp; Analytics</h2>
+      <p>
+        GatePass does <strong>not</strong> include third-party advertising SDKs, behavioral tracking, or developer
+        analytics. On-device barcode recognition uses Google ML Kit Barcode Scanning locally on your device.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Data Retention and Deletion</h2>
+      <p>All scan history, generated QR codes, and settings remain solely on your device under your control:</p>
+      <ul>
+        <li>You can delete individual history records or clear all scan and generated QR history at any time from the <strong>History</strong> tab.</li>
+        <li>You can reset all configuration fields from the <strong>Settings</strong> tab.</li>
+        <li>Uninstalling the App permanently deletes all locally stored data from your device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Security</h2>
+      <div class="callout">
+        We recommend configuring HTTPS (<code>https://</code>) endpoints for your Scanner API URL so ticket
+        verification data is encrypted in transit between your device and your server.
+      </div>
+    </section>
+
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <p>
+        GatePass is intended for event staff and general utility use and is not directed to children under the age
+        of 13. The App does not knowingly collect personal information from children.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect improvements or legal requirements. Any
+        changes will be posted on this page with an updated effective date.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or GatePass, please contact us at:<br />
+        <strong>Email:</strong> <a href="mailto:[Your Contact Email]">[Your Contact Email]</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; [Year] [Your Name / Organization]. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
