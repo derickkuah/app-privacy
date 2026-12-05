@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>AA Plan Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#fff7ed;
+    --surface:#ffffff;
+    --surface-warm:#fff7ed;
+    --surface-teal:#e6f7f4;
+    --surface-yellow:#fff3c4;
+    --ink:#172622;
+    --ink-2:#33423e;
+    --muted:#5f716c;
+    --border:#e9e0d3;
+    --border-strong:#ddd0bd;
+    --coral:#ff5a3c;
+    --coral-dark:#d63e22;
+    --coral-soft:#ffe9e3;
+    --teal:#0d9a8a;
+    --teal-dark:#067a6d;
+    --teal-soft:#dff5f1;
+    --yellow:#ffc531;
+    --yellow-dark:#9a6b00;
+    --shadow:0 10px 30px rgba(23,38,34,.07);
+    --radius:20px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101816;
+      --bg-soft:#16211e;
+      --surface:#182420;
+      --surface-warm:#221d16;
+      --surface-teal:#142e2a;
+      --surface-yellow:#2a2412;
+      --ink:#f0f5f2;
+      --ink-2:#d7e2dd;
+      --muted:#a7bab3;
+      --border:#2a3a35;
+      --border-strong:#3a4d47;
+      --coral:#ff7a5f;
+      --coral-dark:#ff9a85;
+      --coral-soft:#3a231d;
+      --teal:#35c2b2;
+      --teal-dark:#5fd3c6;
+      --teal-soft:#173834;
+      --yellow:#ffd23f;
+      --yellow-dark:#ffd23f;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Nunito", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--teal-dark); text-underline-offset:3px}
+  a:focus-visible, button:focus-visible{outline:3px solid var(--yellow); outline-offset:3px; border-radius:6px}
+  .wrap{max-width:780px; margin:0 auto; padding:0 20px 64px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    margin:0 -20px;
+    padding:28px 20px 0;
+    background:
+      radial-gradient(560px 220px at 15% -40px, var(--surface-yellow) 0, transparent 62%),
+      radial-gradient(520px 240px at 92% -30px, var(--teal-soft) 0, transparent 60%),
+      var(--bg-soft);
+    border-bottom:1px solid var(--border);
+  }
+  .hero-inner{max-width:780px; margin:0 auto; padding-bottom:28px}
+  .kicker{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:"Fredoka", sans-serif; font-weight:600; font-size:13px;
+    letter-spacing:.08em; text-transform:uppercase; color:var(--coral-dark);
+    background:var(--surface); border:1.5px solid var(--border-strong);
+    padding:7px 12px; border-radius:999px;
+  }
+  .kicker i{width:8px;height:8px;border-radius:50%;background:var(--coral);display:inline-block}
+  h1{
+    font-family:"Fredoka", sans-serif; font-weight:700;
+    font-size:clamp(38px, 7vw, 56px); line-height:1.02; letter-spacing:-.01em;
+    margin:18px 0 10px; color:var(--ink);
+  }
+  h1 .accent{color:var(--coral)}
+  .lede{font-size:19px; line-height:1.55; color:var(--ink-2); max-width:620px; margin:0}
+  .meta-row{display:flex; flex-wrap:wrap; gap:10px; margin-top:20px}
+  .pill{
+    display:inline-flex; align-items:center; min-height:36px;
+    padding:7px 13px; border-radius:999px; font-size:14px; font-weight:700;
+    border:1.5px solid var(--border-strong); background:var(--surface); color:var(--ink-2);
+  }
+  .pill strong{color:var(--ink)}
+  .pill.yellow{background:var(--surface-yellow); border-color:var(--yellow); color:var(--ink)}
+
+  /* Short version card — receipt style */
+  .receipt{
+    margin-top:26px; background:var(--surface); border:1.5px solid var(--border-strong);
+    border-radius:16px 16px 0 0; border-bottom:none; box-shadow:var(--shadow);
+    padding:22px 22px 8px; position:relative;
+  }
+  .receipt h2{font-family:"Fredoka",sans-serif; font-size:20px; margin:0 0 4px}
+  .receipt p{margin:0 0 14px; color:var(--muted); font-size:15.5px}
+  .receipt ul{list-style:none; margin:0; padding:0; display:grid; gap:12px}
+  .receipt li{display:flex; gap:12px; align-items:flex-start; font-size:16px; line-height:1.5}
+  .receipt li b{color:var(--ink)}
+  .check{
+    flex:0 0 26px; width:26px; height:26px; border-radius:50%;
+    display:grid; place-items:center; margin-top:1px;
+  }
+  .check.coral{background:var(--coral-soft); color:var(--coral-dark)}
+  .check.teal{background:var(--teal-soft); color:var(--teal-dark)}
+  .check.yellow{background:var(--surface-yellow); color:var(--yellow-dark)}
+  .zigzag{
+    height:12px; margin:14px -22px 0;
+    background:
+      linear-gradient(-45deg, transparent 8px, var(--surface) 0) 0 0/16px 16px repeat-x,
+      linear-gradient(45deg, transparent 8px, var(--surface) 0) 8px 0/16px 16px repeat-x;
+    /* visual tear edge */
+    opacity:1;
+    border-top:1.5px dashed var(--border-strong);
+  }
+
+  /* ---------- TOC ---------- */
+  .toc{margin:28px 0 6px}
+  .toc-title{font-family:"Fredoka",sans-serif; font-size:14px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); margin:0 0 10px}
+  .toc nav{display:flex; flex-wrap:wrap; gap:8px}
+  .toc a{
+    display:inline-flex; align-items:center; min-height:40px;
+    padding:8px 14px; border-radius:999px; text-decoration:none;
+    background:var(--surface); border:1.5px solid var(--border); color:var(--ink-2);
+    font-size:14.5px; font-weight:700;
+  }
+  .toc a:hover{border-color:var(--teal); color:var(--teal-dark)}
+  .toc a span{
+    display:inline-grid; place-items:center; width:20px; height:20px; margin-right:7px;
+    border-radius:50%; background:var(--bg-soft); border:1px solid var(--border);
+    font-size:12px; font-family:"Fredoka",sans-serif;
+  }
+
+  /* ---------- Sections ---------- */
+  section.policy{
+    padding:30px 0 6px; border-top:1.5px dashed var(--border-strong); margin-top:26px;
+    scroll-margin-top:18px;
+  }
+  section.policy:first-of-type{border-top:none}
+  .sec-head{display:flex; gap:14px; align-items:flex-start; margin-bottom:10px}
+  .num{
+    flex:0 0 42px; width:42px; height:42px; border-radius:13px;
+    display:grid; place-items:center;
+    font-family:"Fredoka",sans-serif; font-weight:700; font-size:19px; color:#fff;
+  }
+  .num.coral{background:var(--coral)}
+  .num.teal{background:var(--teal)}
+  .num.yellow{background:var(--yellow); color:#3a2a00}
+  .sec-head h2{
+    font-family:"Fredoka",sans-serif; font-weight:600; font-size:26px; line-height:1.15;
+    margin:5px 0 0; color:var(--ink);
+  }
+  .sec-body{padding-left:56px}
+  @media (max-width:560px){ .sec-body{padding-left:0} }
+  .sec-body p{margin:0 0 14px; color:var(--ink-2)}
+  .sec-body p strong, .sec-body li strong{color:var(--ink)}
+  .sec-body ul{margin:0 0 16px; padding-left:20px; color:var(--ink-2)}
+  .sec-body li{margin-bottom:7px; padding-left:2px}
+  .sec-body li::marker{color:var(--coral)}
+
+  .callout{
+    border-radius:14px; padding:16px 18px; margin:16px 0 18px; font-size:16px; line-height:1.55;
+  }
+  .callout p{margin:0}
+  .callout.teal{background:var(--surface-teal); border:1.5px solid var(--teal-soft)}
+  .callout.warm{background:var(--surface-warm); border:1.5px solid var(--border)}
+  .callout.yellow{background:var(--surface-yellow); border:1.5px solid var(--yellow)}
+  .callout .label{
+    display:block; font-family:"Fredoka",sans-serif; font-weight:600; font-size:13px;
+    letter-spacing:.06em; text-transform:uppercase; margin-bottom:5px; color:var(--ink);
+  }
+
+  .field-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:14px 0 18px}
+  @media (max-width:560px){ .field-grid{grid-template-columns:1fr} }
+  .field{
+    background:var(--surface); border:1.5px solid var(--border); border-radius:12px; padding:12px 14px;
+  }
+  .field b{display:block; font-size:15px; color:var(--ink)}
+  .field span{font-size:14.5px; color:var(--muted); line-height:1.45; display:block; margin-top:2px}
+
+  /* Contact */
+  .contact-card{
+    background:var(--ink); color:#fff; border-radius:var(--radius); padding:24px; margin-top:8px;
+  }
+  @media (prefers-color-scheme: dark){ .contact-card{background:#1f2f2b; border:1.5px solid var(--border-strong)} }
+  .contact-card p{color:#dbe7e2 !important}
+  .contact-card strong{color:#fff !important}
+  .email-link{
+    display:inline-flex; align-items:center; min-height:48px; padding:10px 18px;
+    background:var(--yellow); color:#241a00 !important; font-weight:800; text-decoration:none;
+    border-radius:999px; font-size:17px; margin:6px 0 10px; word-break:break-all;
+  }
+  footer{
+    margin-top:44px; padding-top:20px; border-top:1.5px solid var(--border);
+    color:var(--muted); font-size:14.5px; line-height:1.6;
+  }
+  footer p{margin:0 0 8px}
+  .top-link{
+    display:inline-flex; align-items:center; min-height:40px; padding:8px 6px;
+    font-weight:800; text-decoration:none;
+  }
+  @media print{
+    .toc{display:none}
+    body{font-size:12.5pt}
+    .hero{background:#fff; border:none}
+    section.policy{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="hero-inner">
+    <span class="kicker"><i></i> AA Plan &middot; Group meal splitter</span>
+    <h1>Privacy Policy<br><span class="accent">— simple, like the app.</span></h1>
+    <p class="lede">AA Plan helps you split a group meal fairly — free forever, with no payment and no limit on how many bills you can split. It is built to work without an account and without a server holding your information. Most of what you enter never leaves your phone.</p>
+    <div class="meta-row">
+      <span class="pill yellow">Last updated:&nbsp;<strong>5 December 2026</strong></span>
+      <span class="pill">App: <strong>&nbsp;AA Plan</strong></span>
+      <span class="pill">Free forever &middot; No account &middot; No ads &middot; No tracking</span>
+    </div>
+
+    <div class="receipt" aria-label="Short version">
+      <h2>The short version</h2>
+      <p>If you only read one part, read this:</p>
+      <ul>
+        <li>
+          <span class="check coral" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span><b>Your profile and bills stay on your phone.</b> They are saved in local storage on your device only — never on an AA Plan server. History keeps only your 10 most recent bills.</span>
+        </li>
+        <li>
+          <span class="check teal" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span><b>Receipt photos stay on your phone for scanning.</b> Text is read on-device, so your receipt does not need to leave your phone to be scanned.</span>
+        </li>
+        <li>
+          <span class="check yellow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span><b>Location is only used for Nearby.</b> When you open Nearby, your location is used to look up food places near you via OpenStreetMap. It is never sent to or stored on an AA Plan server.</span>
+        </li>
+        <li>
+          <span class="check coral" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span><b>We do not sell your data, show ads, or track you</b> across apps or websites. There is no AA Plan account to sign up for.</span>
+        </li>
+        <li>
+          <span class="check teal" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span><b>AA Plan is free forever.</b> There is no limit on how many bills you can split, no unlock to buy, and no payment at all. History is the only limit: it keeps the 10 most recent bills — when an 11th is saved, the oldest is automatically deleted from history, and you can delete a bill from history yourself at any time.</span>
+        </li>
+      </ul>
+      <div class="zigzag" aria-hidden="true"></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="toc">
+    <p class="toc-title">On this page</p>
+    <nav aria-label="Privacy policy sections">
+      <a href="#collect"><span>1</span>Data we collect</a>
+      <a href="#device"><span>2</span>Stored on your device</a>
+      <a href="#location"><span>3</span>Location</a>
+      <a href="#receipts"><span>4</span>Receipt scanning</a>
+      <a href="#osm"><span>5</span>OpenStreetMap</a>
+      <a href="#qr"><span>6</span>QR codes</a>
+      <a href="#payments"><span>7</span>Free forever</a>
+      <a href="#children"><span>8</span>Children</a>
+      <a href="#changes"><span>9</span>Changes</a>
+      <a href="#contact"><span>10</span>Contact</a>
+    </nav>
+  </div>
+
+  <!-- 1 -->
+  <section class="policy" id="collect">
+    <div class="sec-head"><span class="num coral">1</span><h2>Data we collect</h2></div>
+    <div class="sec-body">
+      <p>AA Plan is designed to collect as little as possible. <strong>We do not operate a server that receives, stores, or builds a profile from your personal information.</strong></p>
+      <p>That means:</p>
+      <ul>
+        <li><strong>No account.</strong> You do not create an AA Plan account, username, or password, and we do not hold sign-in details for you.</li>
+        <li><strong>No advertising and no tracking.</strong> AA Plan contains no ads, no advertising identifiers, and no third-party tracking for advertising or cross-app profiling.</li>
+        <li><strong>No sale of data.</strong> We do not sell, rent, or share your personal information for marketing.</li>
+        <li><strong>Free forever, no payment.</strong> AA Plan is free to use with no limit on how many bills you can create or split. There is no paid unlock, no subscription, and no in-app payment — see Section 7.</li>
+        <li><strong>No cloud AI.</strong> AA Plan does not send your bills, receipts, or profile to an AI service. It has no AI API or token-based processing for your data — receipt reading happens on your device (see Section 4).</li>
+      </ul>
+      <p>The only information involved in using the app is the information <em>you</em> enter or allow on your own device — your profile details, your bills, and, only when you choose to use them, your camera and location for the features in Sections 3, 4, and 6. How each of those is handled is explained below.</p>
+      <div class="callout warm">
+        <span class="label">In one line</span>
+        <p>If it is listed in the next section, it lives on your phone. We cannot see it, recover it for you, or delete it remotely — because we never receive a copy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="policy" id="device">
+    <div class="sec-head"><span class="num teal">2</span><h2>Data stored on your device</h2></div>
+    <div class="sec-body">
+      <p>AA Plan saves the following <strong>on your phone only, in the app's local storage</strong>. It is not uploaded to an AA Plan server.</p>
+      <div class="field-grid">
+        <div class="field"><b>Name</b><span>Shown in your greeting and profile, as you typed it.</span></div>
+        <div class="field"><b>Phone number &amp; email</b><span>Saved in your profile on this device only, if you choose to add them.</span></div>
+        <div class="field"><b>Profile picture</b><span>The image you pick, stored with your on-device profile.</span></div>
+        <div class="field"><b>Country &amp; currency</b><span>Your country and chosen currency, so new bills and orders use the right currency.</span></div>
+        <div class="field"><b>Bills &amp; splits — history</b><span>Bills you create — people, dishes, charges, and who owes whom. Only the 10 most recent bills are kept in history on your phone.</span></div>
+        <div class="field"><b>App preferences</b><span>Settings such as sound on / off, so the app stays how you left it.</span></div>
+      </div>
+      <p><strong>How long profile and settings stay:</strong> For as long as they remain in the app on that phone. There is no AA Plan cloud backup of this data.</p>
+      <p><strong>How long bills stay — the 10-bill history limit:</strong> Your history keeps only the <strong>most recent 10 bills</strong> on your phone. There is no limit on how many bills you can create and split — the limit is only on how many past bills are kept in history. When you save an 11th bill, the oldest bill is <strong>automatically deleted from history</strong> to make room for the new one. Your profile and preferences are not affected by this. Because there is no cloud backup, a bill that has been automatically deleted from history cannot be restored.</p>
+      <div class="callout yellow">
+        <span class="label">History keeps 10 bills only</span>
+        <p>Save bill 11 and bill 1 is removed from history automatically. If you want a bill gone sooner, you can delete it from history yourself at any time — you do not need to wait for the limit.</p>
+      </div>
+      <p><strong>How to remove it:</strong> You can <strong>manually delete any bill from history</strong> in the app at any time. You can also edit or delete other entries in the app where that option is shown, clear the app's storage in your phone settings, or uninstall AA Plan. Uninstalling removes the locally stored profile and bills from that device. Because we hold no copy, we cannot restore data after it is deleted or if you change or lose your phone.</p>
+      <p><strong>Security:</strong> On-device data is protected by your phone's own security — your device lock and operating system. Please keep your phone locked and up to date.</p>
+      <p><strong>Sharing you choose to do:</strong> If you use the app's share feature — for example, copying or sending a split summary to your group on WhatsApp or another app — that message is sent by you, through that other app, under that app's own privacy policy. AA Plan does not receive it.</p>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="policy" id="location">
+    <div class="sec-head"><span class="num yellow">3</span><h2>Location</h2></div>
+    <div class="sec-body">
+      <p>AA Plan uses your location <strong>only when you open and use Nearby</strong> in the Food Decider, to find food places near you.</p>
+      <ul>
+        <li>Your phone will ask for location permission first. If you decline, Nearby cannot show places around you, and the rest of AA Plan still works.</li>
+        <li>When you allow it, your current location is used to query the <strong>OpenStreetMap Overpass API</strong> for food places within the distance you choose (for example 1, 2, or 5 km). See Section 5.</li>
+        <li>Your location is <strong>never sent to or stored on an AA Plan server</strong> — we do not have one that receives it — and AA Plan does not keep a history of where you have been.</li>
+        <li>Location is not used in the background, and it is not used for ads or tracking.</li>
+      </ul>
+      <p>You can turn location permission off at any time in your phone settings. Nearby will then fall back or stop working, depending on what you choose in the app, without affecting your saved bills or profile.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="policy" id="receipts">
+    <div class="sec-head"><span class="num coral">4</span><h2>Receipt scanning</h2></div>
+    <div class="sec-body">
+      <p>When you scan a receipt, AA Plan reads the text from the photo <strong>on your device</strong> using on-device text recognition (OCR).</p>
+      <ul>
+        <li><strong>Your receipt photo does not leave your phone for scanning.</strong> It is not uploaded to AA Plan, to a cloud OCR service, or to an AI service for processing.</li>
+        <li>The camera is used only when you choose to take a receipt photo or scan a QR code. If you pick an existing photo instead, only the image you select is used.</li>
+        <li>The lines read from the receipt are shown to you to check and correct before a split is calculated. The resulting bill is then stored only on your device, as described in Section 2.</li>
+      </ul>
+      <div class="callout teal">
+        <span class="label">Why on-device matters</span>
+        <p>A receipt can show where and what you ate, and what you spent. Keeping the scan on the phone means that detail does not need to travel anywhere to do its job.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="policy" id="osm">
+    <div class="sec-head"><span class="num teal">5</span><h2>OpenStreetMap</h2></div>
+    <div class="sec-body">
+      <p>Nearby places come from <strong>OpenStreetMap</strong>, a free, community-built map, queried through its Overpass API.</p>
+      <ul>
+        <li>To answer a Nearby search, the Overpass API needs to know the area to search — so your current location coordinates and the search radius are sent <strong>directly from your phone to the OpenStreetMap / Overpass service</strong> for that request. They are not sent to an AA Plan server in between.</li>
+        <li>The place details AA Plan shows — name, distance, cuisine, and opening status — come from OpenStreetMap data. If a detail is not in OpenStreetMap, AA Plan shows it as unknown rather than inventing it, and AA Plan does not add ratings to Nearby places.</li>
+        <li>If you tap Directions, you are taken to OpenStreetMap to view the route there.</li>
+      </ul>
+      <p>OpenStreetMap is a separate service operated by the OpenStreetMap Foundation and community infrastructure. Its handling of the requests it receives is covered by its own policies. Map data &copy; OpenStreetMap contributors — see <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">openstreetmap.org/copyright</a>.</p>
+      <p>If location is denied or the Overpass API is unavailable, the app may show a clearly labelled demo list instead. A demo list is not live results and does not involve your location.</p>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="policy" id="qr">
+    <div class="sec-head"><span class="num yellow">6</span><h2>QR codes</h2></div>
+    <div class="sec-body">
+      <p>AA Plan can scan a table QR code at a restaurant to help you order.</p>
+      <ul>
+        <li>The camera reads the QR code only when you open the QR scanner and point it at a code.</li>
+        <li>Scanning a code <strong>opens the restaurant's ordering page in your browser</strong>. AA Plan does not order, pay, or hold your order inside the app.</li>
+        <li>What you do on that ordering page — including any details you enter there — is between you, the restaurant, and that website, under their own privacy policies. Please check the address of a page a QR code opens before entering personal or payment details, as you would with any QR code.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="policy" id="payments">
+    <div class="sec-head"><span class="num coral">7</span><h2>Free forever — no payments</h2></div>
+    <div class="sec-body">
+      <p>AA Plan is <strong>free forever</strong>. You can create and split as many bills as you like — there is <strong>no 10-bill free limit</strong>, no one-time unlock to buy, and no subscription.</p>
+      <ul>
+        <li><strong>No payment at all.</strong> AA Plan has no checkout, no in-app purchase for continued use, and no paywall. You will never be asked to pay to keep splitting bills.</li>
+        <li><strong>We collect no payment details.</strong> Because there is no payment, AA Plan does not receive, process, or store your card number, bank details, or any other payment information.</li>
+        <li><strong>The 10 in this app is about history, not about free use.</strong> History keeps only your 10 most recent bills on your phone, as described in Section 2 — when an 11th bill is saved, the oldest bill is automatically deleted from history. That history limit does not limit how many new bills you can split.</li>
+        <li>AA Plan itself does not move money between you and the people in your group. The splits it calculates are a record of who owes whom — settling up happens outside the app, however your group chooses.</li>
+      </ul>
+      <div class="callout warm">
+        <span class="label">In one line</span>
+        <p>Free forever, unlimited splits, no payment — history simply keeps your latest 10 bills on your phone.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section class="policy" id="children">
+    <div class="sec-head"><span class="num teal">8</span><h2>Children</h2></div>
+    <div class="sec-body">
+      <p>AA Plan is a general-audience bill-splitting tool and is <strong>not directed at children under 13</strong> (or the minimum age required in your country). It has no account sign-up and collects no personal information on a server.</p>
+      <p>Because profile and bill information is stored only on the device being used, a parent or guardian who is concerned about information entered on a child's device can review and delete it directly in the app, clear the app's storage, or uninstall the app — no request to us is needed for that data to be removed from the device. If you have a question about this, contact us using the details in Section 10.</p>
+    </div>
+  </section>
+
+  <!-- 9 -->
+  <section class="policy" id="changes">
+    <div class="sec-head"><span class="num yellow">9</span><h2>Changes to this policy</h2></div>
+    <div class="sec-body">
+      <p>We may update this policy if AA Plan changes — for example, if a new feature needs a new permission or a new service — or if the law requires it.</p>
+      <ul>
+        <li>When we update it, we will change the <strong>"Last updated"</strong> date at the top of this page and publish the new version at this same address.</li>
+        <li>If a change is significant — for example, if the app ever began storing data in a new place — we will describe the change clearly in the updated policy. The current design, with no AA Plan server holding your profile or bills, is a core part of how the app works.</li>
+        <li>Continuing to use AA Plan after an update takes effect means the updated policy applies from that date. If you do not agree with a change, you can stop using the app and uninstall it, which removes its locally stored data from your device.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="policy" id="contact">
+    <div class="sec-head"><span class="num coral">10</span><h2>Contact</h2></div>
+    <div class="sec-body">
+      <p>Questions about this policy or about privacy in AA Plan? Get in touch:</p>
+      <div class="contact-card">
+        <p><strong>AA Plan — Privacy contact</strong></p>
+        <a class="email-link" href="mailto:derick.kuah@gmail.com">derick.kuah@gmail.com</a>
+        <p style="margin-bottom:0">Please do not send receipt photos, bill details, or payment card information by email — we do not need them to answer a privacy question.</p>
+      </div>
+      <p style="margin-top:16px">AA Plan is free forever and takes no payment, so there is no purchase, unlock, or refund to manage for the app itself.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>AA Plan</strong> — Split the bill fairly in seconds. This policy describes the AA Plan app as released: free forever with no payments and no limit on bills you can split, profile on-device only, bill history keeping only the 10 most recent bills on-device, on-device receipt scanning, and Nearby powered by OpenStreetMap.</p>
+    <p>Map data &copy; OpenStreetMap contributors, available under the Open Database License — <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">openstreetmap.org/copyright</a>.</p>
+    <p>Last updated: 5 December 2026</p>
+    <a class="top-link" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Back to top</a>
+  </footer>
+</main>
+</body>
+</html>
